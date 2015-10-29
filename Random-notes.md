@@ -1,0 +1,2 @@
+-had to change `arduino-1.6.0+Intel/hardware/tools/i586/relocate_sdk.py` to have python2 env
+-default login for galileo: root/no password
